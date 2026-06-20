@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: GitRepoApi
+
+# GitHub API base URL 
+github:
+  api:
+    url: https://api.github.com
